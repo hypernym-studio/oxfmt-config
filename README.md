@@ -20,8 +20,6 @@
 
 ## Usage
 
-### Formatting Commands
-
 Add a `format` command for manual formatting (optional):
 
 ```js
@@ -63,6 +61,8 @@ export default defineConfig({
 
 ## License
 
-Developed in 🇭🇷 Croatia, © Hypernym Studio.
+Developed in 🇭🇷 Croatia.
 
-Released under the [MIT](LICENSE.txt) license.
+Copyright © Ivo Dolenc.
+
+Licensed under the [MIT](LICENSE.txt) License.
