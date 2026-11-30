@@ -1,6 +1,6 @@
 <h1 align="center">@hypernym/oxfmt-config</h1>
 
-<p align="center">Hypernym's internal config for OXFmt.</p>
+<p align="center">Hypernym's internal config for Oxfmt.</p>
 
 <p align="center">
   <a href="https://github.com/hypernym-studio/oxfmt-config">Repository</a>
