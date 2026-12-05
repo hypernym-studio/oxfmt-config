@@ -49,14 +49,17 @@ import {
   defineConfig,
   defaultConfig,
   ignorePatterns,
+  type OxfmtConfig,
 } from '@hypernym/oxfmt-config'
 
-export default defineConfig({
+const config: OxfmtConfig = defineConfig({
   ...defaultConfig,
   singleQuote: false,
   ignorePatterns: [...ignorePatterns, '**/dir/', '**/file.ts'],
   // ...
 })
+
+export { config as default }
 ```
 
 ## License
