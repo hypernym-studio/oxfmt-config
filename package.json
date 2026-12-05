@@ -1,6 +1,6 @@
 {
   "name": "@hypernym/oxfmt-config",
-  "version": "0.1.1",
+  "version": "0.10.0",
   "author": "Ivo Dolenc",
   "description": "Hypernym's internal config for Oxfmt.",
   "license": "MIT",
