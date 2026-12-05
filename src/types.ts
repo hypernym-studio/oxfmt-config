@@ -6,4 +6,4 @@ export default defaultConfig
 export { defineConfig } from 'oxfmt'
 export type * from 'oxfmt'
 
-export * from './'
+export * from './index.ts'

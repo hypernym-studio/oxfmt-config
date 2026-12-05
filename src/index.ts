@@ -1,4 +1,4 @@
-import { defineConfig } from 'oxfmt'
+import { defineConfig, type OxfmtConfig } from 'oxfmt'
 
 export const ignorePatterns: string[] = [
   '**/node_modules/**',
@@ -8,7 +8,7 @@ export const ignorePatterns: string[] = [
   '*.min.js',
 ]
 
-const defaultConfig = defineConfig({
+const defaultConfig: OxfmtConfig = defineConfig({
   printWidth: 80,
   semi: false,
   tabWidth: 2,
